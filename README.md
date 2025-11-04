@@ -96,9 +96,9 @@ This file provides the temporal features for each node (service) in a nested JSO
   // ... other services
 }
 ```
-#### 3. `edge_features.json`
+#### 3. `edge_features_part{i}.json`
 
-This file provides the temporal features for each edge (connection), using a source_id->target_id string as the primary key.
+These files provide the temporal features for each edge (connection), using a source_id->target_id string as the primary key.
 
 ```
 {
