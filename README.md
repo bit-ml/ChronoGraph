@@ -15,7 +15,7 @@ labels aligned with real incidents. We report baseline results spanning forecast
 models, pretrained time-series foundation models, and standard anomaly detectors.
 CHRONOGRAPH offers a realistic benchmark for studying structure-aware forecasting and incident-aware evaluation in microservice systems.
 
-[arxiv preprint]([https://arxiv.org/abs/2410.18970](https://arxiv.org/abs/2509.04449))
+[arxiv preprint](https://arxiv.org/abs/2509.04449)
 
 ## Setup
 
